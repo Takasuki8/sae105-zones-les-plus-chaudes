@@ -1,0 +1,2 @@
+# Garder des fins de ligne Linux, sinon Bash peut refuser le script.
+*.sh text eol=lf

@@ -45,7 +45,7 @@ Dans [l’extrait du 1er juillet 2025 à 14 h UTC](extrait_20250701_14UTC.csv), 
 
 ### Prochaine séance
 
-- Exécuter le [brouillon Bash](reduire.sh) sur Linux et comparer son résultat au contrôle Python. Git Bash n’a pas pu démarrer dans l’environnement de test Windows.
+- Exécuter le [brouillon Bash](reduire.sh) sur Linux. Sous Windows, avec Git Bash, il a fonctionné le 18 décembre et son résultat est identique au contrôle Python (718 468 relevés).
 - Tester manuellement la moyenne sur l’extrait, notamment le traitement de Cap Couronne.
 - Choisir le périmètre des régions complètes et vérifier le rattachement de chaque département.
 - Définir un minimum d’heures valides et vérifier qu’une saison entière ne manque pas à une station.

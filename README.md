@@ -22,4 +22,4 @@ La zone où l’on observe le pic de température le plus élevé est-elle aussi
 
 ## Avancement
 
-Projet en cours. Les scripts, les données retenues et le rapport PDF seront ajoutés après vérification par le binôme.
+Projet en cours. Le [script de prétraitement](reduire.sh), un [extrait des données](extrait_20250701_14UTC.csv) et le [journal de bord](JOURNAL.md) sont disponibles. Les scripts Python et le rapport PDF seront ajoutés après vérification par le binôme.
